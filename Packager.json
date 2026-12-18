@@ -1,0 +1,11 @@
+{
+  "productName": "Schermo",
+  "version": "1.0.0",
+  "identifier": "io.github.felipeherrera.schermo",
+  "publisher": "Felipe Herrera",
+  "licenseFile": "LICENSE",
+  "binariesDir": "eseguibile",
+  "binaries": [{ "path": "schermo", "main": true }],
+  "outDir": "dist",
+  "formats": ["nsis"]
+}
