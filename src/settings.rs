@@ -64,7 +64,8 @@ impl Impostazioni {
 }
 
 pub fn cartella_dati() -> PathBuf {
-    if cfg!(debug_assertions) {
+    // anche nelle prove in release: altrimenti scriverebbero nei dati veri dell'utente
+    if cfg!(any(test, debug_assertions)) {
         if let Ok(d) = std::env::var("SCHERMO_APPDATA") {
             return PathBuf::from(d);
         }
