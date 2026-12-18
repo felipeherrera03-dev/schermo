@@ -28,7 +28,7 @@ cargo test
 
 To keep your user name out of the binary, build with `$env:RUSTFLAGS = "--remap-path-prefix=$env:USERPROFILE=~"`.
 
-Design notes and limits: [docs/STATO.md](docs/STATO.md). License: MIT.
+License: MIT.
 
 ---
 
