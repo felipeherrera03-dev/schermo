@@ -19,6 +19,8 @@ Per chiudere il programma: tasto destro sull'icona, **Esci**.
 
 «Nascondi dati» sfoca a blocchi. Per password o dati molto delicati ritaglia via quella parte.
 
+Guida passo passo: [docs/TUTORIAL.md](docs/TUTORIAL.md).
+
 ## English
 
 A small offline screenshot tool for Windows that sits in the tray. Ctrl+Alt+S captures an area or window, Ctrl+Alt+D the full screen. Draw arrows and boxes, highlight, hide data, copy the text out of the image.
